@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone</title>
+<meta name="description" content="Download awesome-ai-workflows: 260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. A plain-language Windows guide for non-technical users.">
+<meta name="keywords" content="agentic ai, ai workflows, automation, awesome list, comfyui, deepseek, ollama, prompt engineering, self hosted, whisper, ai workflow collection, windows ai tools">
+<meta name="author" content="awesome-ai-workflows">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/HypeNature/awesome-ai-workflows">
+<meta property="og:type" content="website">
+<meta property="og:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta property="og:description" content="260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. Simple download and run instructions for Windows.">
+<meta property="og:url" content="https://github.com/HypeNature/awesome-ai-workflows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta name="twitter:description" content="260+ curated, executable AI workflows with prompts, 4-step SOPs and live demos. Beginner-friendly Windows guide.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2733;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 72px;
+  }
+  header.top {
+    background: linear-gradient(140deg, #ffffff 0%, #eef2ff 100%);
+    border-radius: 18px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(30, 41, 59, 0.09);
+    border: 1px solid #e2e8f5;
+  }
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.25;
+    margin: 0 0 16px;
+    letter-spacing: -0.4px;
+    color: #111827;
+  }
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 44px 0 14px;
+    color: #111827;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 26px 0 8px;
+    color: #1e293b;
+  }
+  p { margin: 0 0 16px; color: #374151; }
+  .lead {
+    font-size: 1.1rem;
+    color: #334155;
+    margin-bottom: 26px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 17px 34px;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #f97316 0%, #db2777 45%, #4f46e5 100%);
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(219, 39, 119, 0.36);
+  }
+  .btn-wrap { margin: 26px 0 8px; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin: 18px 0;
+    box-shadow: 0 6px 18px rgba(30, 41, 59, 0.06);
+  }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #374151; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 20px 0 8px;
+  }
+  .tile {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, 0.06);
+  }
+  .tile strong { display: block; margin-bottom: 6px; color: #111827; font-size: 1rem; }
+  .tile span { font-size: 0.95rem; color: #4b5563; }
+  .steps {
+    counter-reset: step;
+    list-style: none;
+    padding-left: 0;
+  }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 52px;
+    margin-bottom: 20px;
+    min-height: 34px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 34px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+  }
+  .inline-link {
+    color: #4338ca;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #c7d2fe;
+  }
+  .inline-link:hover { border-bottom-color: #4338ca; }
+  .faq-q { font-weight: 700; color: #111827; margin: 22px 0 6px; }
+  .faq-a { margin: 0 0 6px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone</title>
+<meta name="description" content="Download awesome-ai-workflows: 260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. A plain-language Windows guide for non-technical users.">
+<meta name="keywords" content="agentic ai, ai workflows, automation, awesome list, comfyui, deepseek, ollama, prompt engineering, self hosted, whisper, ai workflow collection, windows ai tools">
+<meta name="author" content="awesome-ai-workflows">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/HypeNature/awesome-ai-workflows">
+<meta property="og:type" content="website">
+<meta property="og:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta property="og:description" content="260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. Simple download and run instructions for Windows.">
+<meta property="og:url" content="https://github.com/HypeNature/awesome-ai-workflows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta name="twitter:description" content="260+ curated, executable AI workflows with prompts, 4-step SOPs and live demos. Beginner-friendly Windows guide.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2733;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 72px;
+  }
+  header.top {
+    background: linear-gradient(140deg, #ffffff 0%, #eef2ff 100%);
+    border-radius: 18px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(30, 41, 59, 0.09);
+    border: 1px solid #e2e8f5;
+  }
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.25;
+    margin: 0 0 16px;
+    letter-spacing: -0.4px;
+    color: #111827;
+  }
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 44px 0 14px;
+    color: #111827;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 26px 0 8px;
+    color: #1e293b;
+  }
+  p { margin: 0 0 16px; color: #374151; }
+  .lead {
+    font-size: 1.1rem;
+    color: #334155;
+    margin-bottom: 26px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 17px 34px;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #f97316 0%, #db2777 45%, #4f46e5 100%);
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(219, 39, 119, 0.36);
+  }
+  .btn-wrap { margin: 26px 0 8px; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin: 18px 0;
+    box-shadow: 0 6px 18px rgba(30, 41, 59, 0.06);
+  }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #374151; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 20px 0 8px;
+  }
+  .tile {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, 0.06);
+  }
+  .tile strong { display: block; margin-bottom: 6px; color: #111827; font-size: 1rem; }
+  .tile span { font-size: 0.95rem; color: #4b5563; }
+  .steps {
+    counter-reset: step;
+    list-style: none;
+    padding-left: 0;
+  }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 52px;
+    margin-bottom: 20px;
+    min-height: 34px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 34px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+  }
+  .inline-link {
+    color: #4338ca;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #c7d2fe;
+  }
+  .inline-link:hover { border-bottom-color: #4338ca; }
+  .faq-q { font-weight: 700; color: #111827; margin: 22px 0 6px; }
+  .faq-a { margin: 0 0 6px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    header.top { padding: 28px 20px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    .btn { display: block; text-align: center; padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <h1>⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone</h1>
+  <p class="lead">A carefully organized library of 260+ AI workflows you can actually use. Every entry comes with the prompts, a short four-step plan of action, and a working demo, so you can go from "I wonder how that works" to "I just did it myself" without writing a single line of code.</p>
+  <p>If you have ever collected a long list of AI bookmarks and never opened them again, this is the opposite. Each workflow in this collection is written so an ordinary Windows user can follow it from start to finish, using familiar tools and plain language instructions.</p>
+  <div class="btn-wrap">
+    <a class="btn" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">⬇️ Download awesome-ai-workflows</a>
+  </div>
+  <p style="margin-top:18px;font-size:0.95rem;color:#64748b;">Visit this link to download the application.</p>
+</header>
+
+<h2>🤔 What Is This, Exactly?</h2>
+<p>Think of awesome-ai-workflows as a well-organized recipe book. Instead of recipes for dinner, each page describes a repeatable way to get a useful result from AI tools: summarizing long meetings, turning voice notes into written records, cleaning up product photos, drafting research briefs, or building a small automation that saves you an hour every week.</p>
+<p>Most "awesome lists" stop at a one-line description and a link. This one goes further. Every workflow includes the exact prompt text, a numbered four-step procedure, and a live demo you can look at before you try it yourself. That means you are never guessing what to type or what order to do things in.</p>
+<p>The collection is built around tools that are popular, well documented, and mostly free to start with, including local model runners, image generation interfaces, speech transcription utilities, and prompt libraries. It also covers self-hosted options, so the workflows keep working on your own computer even when an online service changes its rules.</p>
+
+<h2>✨ What You Get Inside</h2>
+<div class="grid">
+  <div class="tile">
+    <strong>260+ workflows</strong>
+    <span>Organized by goal, not by tool, so you can start from the result you want.</span>
+  </div>
+  <div class="tile">
+    <strong>Ready-to-paste prompts</strong>
+    <span>Copy the text, change the details, and run it. No prompt-writing skill required.</span>
+  </div>
+  <div class="tile">
+    <strong>4-step SOPs</strong>
+    <span>Short, numbered procedures that keep you from skipping a step.</span>
+  </div>
+  <div class="tile">
+    <strong>Live demos</strong>
+    <span>See the output before you invest time in setting anything up.</span>
+  </div>
+  <div class="tile">
+    <strong>Tool combinations</strong>
+    <span>Learn which tools pair well together, and why.</span>
+  </div>
+  <div class="tile">
+    <strong>Self-hosted friendly</strong>
+    <span>Options that run locally when privacy or offline use matters.</span>
+  </div>
+</div>
+
+<h2>🚀 Getting Started on Windows</h2>
+<p>You do not need to install anything complicated to begin. The steps below are the same for a brand-new laptop and an older desktop. Set aside about ten minutes for the first pass.</p>
+<ol class="steps">
+  <li><strong>Visit the download page.</strong> Open <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">the releases page</a> in your browser. Visit this link to download the application.</li>
+  <li><strong>Pick the newest release.</strong> The list is ordered with the most recent version at the top. Read the short description next to each entry and choose the one labeled as the latest.</li>
+  <li><strong>Save the file to your computer.</strong> Your browser will ask where to put it. The Downloads folder is a fine choice, because it is easy to find again later.</li>
+  <li><strong>Open the file when it finishes.</strong> Depending on how your browser behaves, it may open automatically. If it does not, press the Windows key, type Downloads, and press Enter to open that folder.</li>
+  <li><strong>Follow the on-screen prompts.</strong> If Windows shows a blue "Windows protected your PC" message, click "More info" and then "Run anyway." This is a standard message for files downloaded from the internet.</li>
+</ol>
+
+<h2>⬇️ Download and Setup</h2>
+<div class="card">
+  <p>All versions of awesome-ai-workflows are published on one page. That page is the single place you need to remember.</p>
+  <p><strong>Visit this link to download the application:</strong><br>
+  <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">https://github.com/HypeNature/awesome-ai-workflows/releases</a></p>
+  <p>Once the page opens, look for the heading marked "Latest" at the top of the list. The item directly beneath it is the current version. Click it, and your browser will take care of the rest. If your browser asks whether to keep the file, choose Keep.</p>
+  <p>After the file is on your computer, open your Downloads folder and double-click the item. Windows may ask for permission to run it. Allow it, and the application will open.</p>
+</div>
+
+<h2>🖥️ What You Need</h2>
+<ul>
+  <li><strong>Windows 10 or Windows 11.</strong> Both the 64-bit Home and Professional editions work.</li>
+  <li><strong>About 4 GB of free disk space</strong> for the application and its working files. Workflows that use local AI models need considerably more room, and the notes for each workflow tell you how much.</li>
+  <li><strong>At least 8 GB of memory.</strong> 16 GB gives you a much smoother experience when running several workflows back to back.</li>
+  <li><strong>A stable internet connection</strong> for downloading the collection and for any workflow that relies on online services. Purely local workflows can run offline after setup.</li>
+  <li><strong>A modern browser</strong> such as Edge, Chrome, or Firefox, since many workflow guides point to browser-based demos.</li>
+</ul>
+<p>There is no account to create, no subscription screen, and no credit card field anywhere in the process. If a page ever asks for payment, you are not on the right page.</p>
+
+<h2>🧭 How to Use the Workflows</h2>
+<p>Start with the category that matches a real task on your desk this week. If you record meetings, open the transcription section. If you write product descriptions, open the writing section. Reading a workflow that solves a problem you already have is far more motivating than browsing at random.</p>
+<p>Each entry follows the same layout, so once you have read one, you can skim the rest quickly:</p>
+<ul>
+  <li><strong>What it does</strong> in one plain sentence.</li>
+  <li><strong>What you need</strong>, listed as tools or files.</li>
+  <li><strong>The four steps</strong>, numbered and in order.</li>
+  <li><strong>The prompt</strong>, ready to copy and paste.</li>
+  <li><strong>A live demo</strong>, so you can compare your result to a real one.</li>
+</ul>
+<p>Try one workflow end to end before collecting more. The habit of finishing a workflow is worth more than a long list of half-read ones.</p>
+
+<h2>💡 Tips for First-Time Users</h2>
+<ul>
+  <li><strong>Keep the prompts as written the first time.</strong> Change one detail at a time so you can see what made the difference.</li>
+  <li><strong>Write your own examples in.</strong> Generic prompts produce generic results; a specific example produces a specific answer.</li>
+  <li><strong>Save your favorite outputs.</strong> A small folder of good results becomes your personal reference library.</li>
+  <li><strong>Do not skip the demo.</strong> It tells you what "good" looks like, which makes it much easier to judge your own attempt.</li>
+  <li><strong>Revisit the collection monthly.</strong> New workflows are added regularly, and the page always reflects the newest set.</li>
+</ul>
+
+<h2>🔒 Privacy and Local Use</h2>
+<p>Some workflows send text to an online service, and some run entirely on your own machine. The collection marks which is which on every entry, so you can decide before you start. If you handle confidential material, choose the workflows tagged for local use. Those keep your files and text on your computer, and they continue to work without an internet connection once everything is set up.</p>
+
+<h2>❓ Common Questions</h2>
+<p class="faq-q">Do I need to know how to program?</p>
+<p class="faq-a">No. The workflows are written for people who use a computer every day but have never written code. If you can copy and paste text and follow numbered steps, you have everything you need.</p>
+<p class="faq-q">Is this free?</p>
+<p class="faq-a">The collection itself is free to download. Some of the tools mentioned inside have optional paid plans, but each workflow explains a no-cost path first.</p>
+<p class="faq-q">Where do I get the newest version?</p>
+<p class="faq-a">Everything is published in one place. Visit <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">the releases<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone</title>
+<meta name="description" content="Download awesome-ai-workflows: 260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. A plain-language Windows guide for non-technical users.">
+<meta name="keywords" content="agentic ai, ai workflows, automation, awesome list, comfyui, deepseek, ollama, prompt engineering, self hosted, whisper, ai workflow collection, windows ai tools">
+<meta name="author" content="awesome-ai-workflows">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/HypeNature/awesome-ai-workflows">
+<meta property="og:type" content="website">
+<meta property="og:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta property="og:description" content="260+ curated, executable AI workflows and implementation guides with prompts, 4-step SOPs and live demos. Simple download and run instructions for Windows.">
+<meta property="og:url" content="https://github.com/HypeNature/awesome-ai-workflows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone">
+<meta name="twitter:description" content="260+ curated, executable AI workflows with prompts, 4-step SOPs and live demos. Beginner-friendly Windows guide.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6fb;
+    color: #1f2733;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 72px;
+  }
+  header.top {
+    background: linear-gradient(140deg, #ffffff 0%, #eef2ff 100%);
+    border-radius: 18px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(30, 41, 59, 0.09);
+    border: 1px solid #e2e8f5;
+  }
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.25;
+    margin: 0 0 16px;
+    letter-spacing: -0.4px;
+    color: #111827;
+  }
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    margin: 44px 0 14px;
+    color: #111827;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 26px 0 8px;
+    color: #1e293b;
+  }
+  p { margin: 0 0 16px; color: #374151; }
+  .lead {
+    font-size: 1.1rem;
+    color: #334155;
+    margin-bottom: 26px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 17px 34px;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 14px;
+    background: linear-gradient(120deg, #f97316 0%, #db2777 45%, #4f46e5 100%);
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.32);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover, .btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(219, 39, 119, 0.36);
+  }
+  .btn-wrap { margin: 26px 0 8px; }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin: 18px 0;
+    box-shadow: 0 6px 18px rgba(30, 41, 59, 0.06);
+  }
+  ul, ol { margin: 0 0 16px; padding-left: 24px; }
+  li { margin-bottom: 10px; color: #374151; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin: 20px 0 8px;
+  }
+  .tile {
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, 0.06);
+  }
+  .tile strong { display: block; margin-bottom: 6px; color: #111827; font-size: 1rem; }
+  .tile span { font-size: 0.95rem; color: #4b5563; }
+  .steps {
+    counter-reset: step;
+    list-style: none;
+    padding-left: 0;
+  }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 52px;
+    margin-bottom: 20px;
+    min-height: 34px;
+  }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 34px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.28);
+  }
+  .inline-link {
+    color: #4338ca;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid #c7d2fe;
+  }
+  .inline-link:hover { border-bottom-color: #4338ca; }
+  .faq-q { font-weight: 700; color: #111827; margin: 22px 0 6px; }
+  .faq-a { margin: 0 0 6px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    header.top { padding: 28px 20px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    .btn { display: block; text-align: center; padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top" style="max-width:900px;margin:0 auto;">
+  <h1 style="font-size:2.05rem;line-height:1.25;margin:0 0 16px;color:#111827;">⚡ awesome-ai-workflows - Ready-to-Run AI Workflows for Everyone</h1>
+  <p class="lead">A carefully organized library of 260+ AI workflows you can actually use. Every entry comes with the prompts, a short four-step plan of action, and a working demo, so you can go from "I wonder how that works" to "I just did it myself" without writing a single line of code.</p>
+  <p>If you have ever collected a long list of AI bookmarks and never opened them again, this is the opposite. Each workflow in this collection is written so an ordinary Windows user can follow it from start to finish, using familiar tools and plain-language instructions.</p>
+  <div class="btn-wrap">
+    <a class="btn" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">⬇️ Download awesome-ai-workflows</a>
+  </div>
+  <p style="margin-top:18px;font-size:0.95rem;color:#64748b;">Visit this link to download the application.</p>
+</header>
+
+<h2>🤔 What Is This, Exactly?</h2>
+<p>Think of awesome-ai-workflows as a well-organized recipe book. Instead of recipes for dinner, each page describes a repeatable way to get a useful result from AI tools: summarizing long meetings, turning voice notes into written records, cleaning up product photos, drafting research briefs, or building a small automation that saves you an hour every week.</p>
+<p>Most "awesome lists" stop at a one-line description and a link. This one goes further. Every workflow includes the exact prompt text, a numbered four-step procedure, and a live demo you can look at before you try it yourself. That means you are never guessing what to type or what order to do things in.</p>
+<p>The collection is built around tools that are popular, well documented, and mostly free to start with, including local model runners, image generation interfaces, speech transcription utilities, and prompt libraries. It also covers self-hosted options, so the workflows keep working on your own computer even when an online service changes its rules.</p>
+
+<h2>✨ What You Get Inside</h2>
+<div class="grid">
+  <div class="tile">
+    <strong>260+ workflows</strong>
+    <span>Organized by goal, not by tool, so you can start from the result you want.</span>
+  </div>
+  <div class="tile">
+    <strong>Ready-to-paste prompts</strong>
+    <span>Copy the text, change the details, and run it. No prompt-writing skill required.</span>
+  </div>
+  <div class="tile">
+    <strong>4-step SOPs</strong>
+    <span>Short, numbered procedures that keep you from skipping a step.</span>
+  </div>
+  <div class="tile">
+    <strong>Live demos</strong>
+    <span>See the output before you invest time in setting anything up.</span>
+  </div>
+  <div class="tile">
+    <strong>Tool combinations</strong>
+    <span>Learn which tools pair well together, and why.</span>
+  </div>
+  <div class="tile">
+    <strong>Self-hosted friendly</strong>
+    <span>Options that run locally when privacy or offline use matters.</span>
+  </div>
+</div>
+
+<h2>🚀 Getting Started on Windows</h2>
+<p>You do not need to install anything complicated to begin. The steps below are simple and take only a few minutes.</p>
+<ol class="steps">
+  <li><strong>Visit the download page.</strong> Open <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">the releases page</a> in your browser. Visit this link to download the application.</li>
+  <li><strong>Find the latest entry.</strong> The page lists versions with the newest at the top. Look for the heading marked "Latest."</li>
+  <li><strong>Choose that entry.</strong> Clicking the latest item begins the download process through your browser.</li>
+  <li><strong>Keep the page handy.</strong> You can return to it anytime to check for newer workflow collections.</li>
+</ol>
+
+<h2>⬇️ Download and Setup</h2>
+<div class="card">
+  <p>All versions of awesome-ai-workflows are published on one page. That page is the single place you need to remember.</p>
+  <p><strong>Visit this link to download the application:</strong><br>
+  <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">https://github.com/HypeNature/awesome-ai-workflows/releases</a></p>
+  <p>Once the page opens, look for the heading marked "Latest" at the top of the list. The item directly beneath it is the current version.</p>
+  <p>You do not need an account, a subscription, or a credit card. If a page ever asks for payment, you are not on the right page.</p>
+</div>
+
+<h2>🖥️ What You Need</h2>
+<ul>
+  <li><strong>Windows 10 or Windows 11.</strong> Both the 64-bit Home and Professional editions work.</li>
+  <li><strong>About 4 GB of free disk space</strong> for the application and its working files. Workflows that use local AI models need considerably more room, and the notes for each workflow tell you how much.</li>
+  <li><strong>At least 8 GB of memory.</strong> 16 GB gives you a much smoother experience when running several workflows back to back.</li>
+  <li><strong>A stable internet connection</strong> for downloading the collection and for any workflow that relies on online services. Purely local workflows can run offline after setup.</li>
+  <li><strong>A modern browser</strong> such as Edge, Chrome, or Firefox, since many workflow guides point to browser-based demos.</li>
+</ul>
+
+<h2>🧭 How to Use the Workflows</h2>
+<p>Start with the category that matches a real task on your desk this week. If you record meetings, open the transcription section. If you write product descriptions, open the writing section. Reading a workflow that solves a problem you already have is far more motivating than browsing at random.</p>
+<p>Each entry follows the same layout, so once you have read one, you can skim the rest quickly:</p>
+<ul>
+  <li><strong>What it does</strong> in one plain sentence.</li>
+  <li><strong>What you need</strong>, listed as tools or files.</li>
+  <li><strong>The four steps</strong>, numbered and in order.</li>
+  <li><strong>The prompt</strong>, ready to copy and paste.</li>
+  <li><strong>A live demo</strong>, so you can compare your result to a real one.</li>
+</ul>
+<p>Try one workflow end to end before collecting more. The habit of finishing a workflow is worth more than a long list of half-read ones.</p>
+
+<h2>💡 Tips for First-Time Users</h2>
+<ul>
+  <li><strong>Keep the prompts as written the first time.</strong> Change one detail at a time so you can see what made the difference.</li>
+  <li><strong>Write your own examples in.</strong> Generic prompts produce generic results; a specific example produces a specific answer.</li>
+  <li><strong>Save your favorite outputs.</strong> A small folder of good results becomes your personal reference library.</li>
+  <li><strong>Do not skip the demo.</strong> It tells you what "good" looks like, which makes it much easier to judge your own attempt.</li>
+  <li><strong>Revisit the collection monthly.</strong> New workflows are added regularly, and the page always reflects the newest set.</li>
+</ul>
+
+<h2>🔒 Privacy and Local Use</h2>
+<p>Some workflows send text to an online service, and some run entirely on your own machine. The collection marks which is which on every entry, so you can decide before you start. If you handle confidential material, choose the workflows tagged for local use. Those keep your files and text on your computer, and they continue to work without an internet connection once everything is set up.</p>
+
+<h2>❓ Common Questions</h2>
+<p class="faq-q">Do I need to know how to program?</p>
+<p class="faq-a">No. The workflows are written for people who use a computer every day but have never written code. If you can copy and paste text and follow numbered steps, you have everything you need.</p>
+<p class="faq-q">Is this free?</p>
+<p class="faq-a">The collection itself is free to download. Some of the tools mentioned inside have optional paid plans, but each workflow explains a no-cost path first.</p>
+<p class="faq-q">Where do I get the newest version?</p>
+<p class="faq-a">Everything is published in one place. Visit <a class="inline-link" href="https://github.com/HypeNature/awesome-ai-workflows/releases" target="_blank" rel="noopener">the releases page</a> to download the application.</p>
+<p class="faq-q">Will this work on an older laptop?</p>
+<p class="faq-a">Many text-based workflows run comfortably on older machines. Image, audio, and local model workflows are heavier, and each entry gives guidance on what works best.</p>
+
+</div>
+</body>
+</html>
